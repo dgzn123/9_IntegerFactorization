@@ -21,7 +21,7 @@ int main(void) {
         int d = t / mask;
         t %= mask;
         mask /= 10;
-        printf("%d", d);               //输出
+        printf("%d", d);                //输出
         if ( mask > 0 ) {
             printf("|");
         }
